@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASHEN LEDGER — a roguelike deckbuilder</title>
+<meta name="description" content="Climb a burning ledger-tower: draft cards, read enemy intents, spend gold, rest, and face the Auditor. A seeded roguelike deckbuilder in one static page.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="embers" aria-hidden="true"></canvas>
+<div id="app">
+  <header id="topbar"></header>
+  <main id="stage"></main>
+  <footer id="hintbar"></footer>
+</div>
+<div id="modal" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="game.js"></script>
+</body>
+</html>
